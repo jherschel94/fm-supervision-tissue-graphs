@@ -160,18 +160,4 @@ python count_flops.py graphs/bach_tan_raw.pkl --n-crops 300
 
 The masked computation of TAN requires about 0.10 GFLOPs per superpixel; the dense GPU implementation
 used for training executes about 0.28 GFLOPs.
-
-## Citation
-
-```bibtex
-@inproceedings{herschel2027beyond,
-  author    = {Herschel, Jan and von Gladiss, Anselm},
-  title     = {Beyond Semantic Labels: Foundation Model Supervision for Tissue Graph Node Features},
-  booktitle = {Medical Imaging with Deep Learning (MIDL)},
-  year      = {2027},
-  note      = {under review}
-}
-```
-
-TAN: Herschel and von Gladiss, *TAN: A Size- and Form-Adaptive Masked-Convolution Encoder for Tissue
 Graphs*, arXiv:2610.23475.
